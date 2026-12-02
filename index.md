@@ -37,6 +37,11 @@ The project involved mechanical design, machining and rapid prototyping, electro
 
 A demo of the interface can be seen below.
 
+<video controls muted playsinline
+       style="width: 100%; height: auto; margin: 15px 0;">
+  <source src="https://github.com/user-attachments/assets/223db434-d537-4def-aec4-179deeb145b1"
+          type="video/mp4">
+</video>
 ## The Poolinator
 As a team, we programmed the Franka Emika Robot (FER) to play a game of pool on a tabletop pool set. The FER will continue to attempt to knock the blue balls into a pocket until the red ball gets knocked into a pocket or when all of the balls have been cleared off the table. 
 
