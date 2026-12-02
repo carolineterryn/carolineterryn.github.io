@@ -7,7 +7,7 @@ To view my resume, [click here](https://github.com/user-attachments/files/357501
 ## A Configurable Six Degree-of-Freedom Passive Interface for Teleoperation
 As part of my Master's thesis at Imperial College London, I designed and developed a six-degree-of-freedom teleoperation interface with passive force feedback for potential applications in robotic surgery and disaster management. The interface is based on a Stewart platform and incorporates six bio-inspired pneumatic actuators that generate tunable, nonlinear forces without the need for motors or complex transmission systems. The actuators provide a means of estimating forces using pressure and displacement measurements, while their nonlinear resistance intuitively constrains the user within the interface's workspace.
 
-<img width="500" alt="Poolinator in Action" src="https://github.com/user-attachments/assets/ab40a052-6dd3-48f3-a214-d8fd682553aa" />
+<img width="500" alt="interface_cad" src="https://github.com/user-attachments/assets/0899641f-f73b-4f32-a6e9-3ef180a0d7d1" />
 
 The project involved mechanical design, machining and rapid prototyping, electronic circuit design, sensor integration, and the development of software for forward kinematics, workspace characterization, and data acquisition. I also conducted a series of experiments to characterize the mechanical properties of the actuators and evaluate the performance of the assembled interface.
 
