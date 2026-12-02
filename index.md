@@ -9,12 +9,11 @@ As part of my Master's thesis at Imperial College London, I designed and develop
 
 <div style="display: grid; grid-template-columns: 1.9fr 1fr; gap: 10px; align-items: center; margin: 20px 0;">
 
-  <!-- Left: main CAD image -->
-  <div>
+  <div style="min-width: 0;">
     <img
-      src="https://github.com/user-attachments/assets/0899641f-f73b-4f32-a6e9-3ef180a0d7d1"
-      alt="Interface CAD"
-      style="width: 100%; height: auto; display: block;"
+    src="https://github.com/user-attachments/assets/0899641f-f73b-4f32-a6e9-3ef180a0d7d1"
+    alt="Interface CAD"
+    style="width: 100%; max-width: 100%; height: auto; object-fit: contain; display: block;"
     />
   </div>
 
