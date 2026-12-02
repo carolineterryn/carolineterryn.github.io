@@ -1,13 +1,20 @@
 theme: jekyll-theme-minimal
 title: Caroline Terryn
-description: > 
-  <img src="https://github.com/user-attachments/assets/1ba490a8-0eda-4a68-8f4d-693a82aa6fc4" 
-       alt="Headshot" 
-       width="264" 
-       height="465">
+
+description: |
+  <img 
+    src="https://github.com/user-attachments/assets/1ba490a8-0eda-4a68-8f4d-693a82aa6fc4"
+    alt="Headshot"
+    style="width: 100%; max-width: 240px; height: auto; border-radius: 6px; margin-bottom: 20px;"
+  >
+
   <p>
-    Imperial College London | M.Sc. in Human and Biological Robotics
+    <strong>Imperial College London</strong><br>
+    M.Sc. in Human and Biological Robotics
   </p>
+
   <p>
-    Northwestern University | B.S. in Mechanical Engineering with a Concentration in Robotics
+    <strong>Northwestern University</strong><br>
+    B.S. in Mechanical Engineering<br>
+    Concentration in Robotics
   </p>
