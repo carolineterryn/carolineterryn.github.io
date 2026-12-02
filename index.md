@@ -167,6 +167,8 @@ showSlides();
 showSlidesNew();
 </script>
 
+<div style="margin-bottom: 30px;"></div>
+
 ## Solid Modeling
 Below is a slidehow to showcase the surface modeling projects I have worked on, focusing on components and assemblies with smooth, curved surfaces. 
 
