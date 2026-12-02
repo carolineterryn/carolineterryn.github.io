@@ -7,32 +7,33 @@ To view my resume, [click here](https://github.com/user-attachments/files/357501
 ## A Configurable Six Degree-of-Freedom Passive Interface for Teleoperation
 As part of my Master's thesis at Imperial College London, I designed and developed a six-degree-of-freedom teleoperation interface with passive force feedback for potential applications in robotic surgery and disaster management. The interface is based on a Stewart platform and incorporates six bio-inspired pneumatic actuators that generate tunable, nonlinear forces without the need for motors or complex transmission systems. The actuators provide a means of estimating forces using pressure and displacement measurements, while their nonlinear resistance intuitively constrains the user within the interface's workspace.
 
-<div style="display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap;">
+<div style="display: grid; grid-template-columns: 1.9fr 1fr; gap: 10px; align-items: center; margin: 20px 0;">
 
-  <!-- Left: existing image -->
-  <div style="flex: 1; min-width: 300px;">
+  <!-- Left: main CAD image -->
+  <div>
     <img
       src="https://github.com/user-attachments/assets/0899641f-f73b-4f32-a6e9-3ef180a0d7d1"
-      alt="CAD model of passive teleoperation interface"
-      style="width: 100%; height: auto;"
+      alt="Interface CAD"
+      style="width: 100%; height: auto; display: block;"
     />
   </div>
 
   <!-- Right: two stacked images -->
-  <div style="flex: 1; min-width: 300px; display: flex; flex-direction: column; gap: 20px;">
+  <div style="display: flex; flex-direction: column; gap: 10px;">
     <img
       src="https://github.com/user-attachments/assets/42f9da03-db0d-4c08-a255-bc016ba93ea0"
-      alt="Stewart platform architecture"
-      style="width: 100%; height: auto;"
+      alt="Architecture"
+      style="width: 100%; height: auto; display: block;"
     />
     <img
       src="https://github.com/user-attachments/assets/3b613101-6093-4547-b151-2a0de3fe2ec7"
-      alt="Base and moving platform architecture"
-      style="width: 100%; height: auto;"
+      alt="Platform architecture"
+      style="width: 100%; height: auto; display: block;"
     />
   </div>
 
 </div>
+
 The project involved mechanical design, machining and rapid prototyping, electronic circuit design, sensor integration, and the development of software for forward kinematics, workspace characterization, and data acquisition. I also conducted a series of experiments to characterize the mechanical properties of the actuators and evaluate the performance of the assembled interface.
 
 A demo of the interface can be seen below.
