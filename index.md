@@ -4,6 +4,15 @@ If you wish to reach out, [click here](mailto:carolineterryn2025@u.northwestern.
 
 To view my resume, [click here](https://github.com/user-attachments/files/35750196/Caroline.Terryn.Resume.PhD.Applications.pdf).
 
+## A Configurable Six Degree-of-Freedom Passive Interface for Teleoperation
+As part of my Master's thesis at Imperial College London, I designed and developed a six-degree-of-freedom teleoperation interface with passive force feedback for potential applications in robotic surgery and disaster management. The interface is based on a Stewart platform and incorporates six bio-inspired pneumatic actuators that generate tunable, nonlinear forces without the need for motors or complex transmission systems. The actuators provide a means of estimating forces using pressure and displacement measurements, while their nonlinear resistance intuitively constrains the user within the interface's workspace.
+
+<img width="500" alt="Poolinator in Action" src="https://github.com/user-attachments/assets/ab40a052-6dd3-48f3-a214-d8fd682553aa" />
+
+The project involved mechanical design, machining and rapid prototyping, electronic circuit design, sensor integration, and the development of software for forward kinematics, workspace characterization, and data acquisition. I also conducted a series of experiments to characterize the mechanical properties of the actuators and evaluate the performance of the assembled interface.
+
+A demo of the interface can be seen below.
+
 ## The Poolinator
 As a team, we programmed the Franka Emika Robot (FER) to play a game of pool on a tabletop pool set. The FER will continue to attempt to knock the blue balls into a pocket until the red ball gets knocked into a pocket or when all of the balls have been cleared off the table. 
 
