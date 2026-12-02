@@ -247,6 +247,15 @@ Each configuration was calculated using the kinematics of the youBot (shown in t
 
 <div style="margin-bottom: 30px;"></div>
 
+## Exploring Soft Actor-Critic Reinforcement Learning
+As part of my Master's at Imperial College London, I wrote an article exploring the mathematical foundations and implementation of Soft Actor-Critic (SAC), a reinforcement learning algorithm particularly well suited to continuous control problems. My goal was to develop an intuitive understanding of the algorithm by breaking down its individual components, explaining the mathematical reasoning behind them, and demonstrating how they translate into code.
 
+To complement the theoretical explanation, I trained two agents on single- and double-pole balancing tasks using PyTorch and the DeepMind Control Suite. These experiments illustrate how the underlying principles of SAC translate into learning behaviour and how the algorithm performs as the complexity of the dynamical system increases.
+
+<a href="https://medium.com/@caroline-t/soft-actor-critic-explanation-and-performance-on-the-cart-pole-balance-task-ec6abf84d260" target="_blank" rel="noopener noreferrer">
+  Click here to read the full article
+</a>.
+
+<div style="margin-bottom: 30px;"></div>
 
 
