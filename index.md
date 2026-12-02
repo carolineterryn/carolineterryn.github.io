@@ -53,84 +53,6 @@ As a team, we programmed the Franka Emika Robot (FER) to play a game of pool on 
 
 [Click here to view the full Poolinator Demo](https://drive.google.com/file/d/1psu3DP3Hr34mRSthxlqQxPMicgn3MlMN/view?usp=sharing)
 
-## Teleoperated Turtle
-Using the `turtlesim` package on ROS, I developed code to command a turtle to traverse waypoints that are generated via service calls. Once the turtle finishes traversing a cycle of waypoints, a custom message is published on the `/loop_metrics` topic that contains the number of loops completed by the turtle, the actual distance traveled, and the error between the actual distance traveled and the straight-line distance of the path.
-
-A video of the turtle following the waypoints can be seen below.
-
-<video width="500" controls>
-  <source src="https://github.com/user-attachments/assets/2dac45da-11d4-454e-9fd4-bd8c3972bc1d" type="video/webm">
-</video>
-
-<div style="margin-bottom: 30px;"></div>
-
-## Solid Modeling
-Below is a slidehow to showcase the surface modeling projects I have worked on, focusing on components and assemblies with smooth, curved surfaces. 
-
-<div class="slideshow-container-new">
-  <!-- Slide 1 -->
-  <div class="mySlidesNew fade">
-    <img src="https://github.com/user-attachments/assets/f6bf8bd6-6267-4b4e-8880-cfb2abbe8962" style="height:400px" alt="Moshi Phone">
-    <div class="caption">Moshi Phone</div>
-  </div>
-
-  <!-- Slide 2 -->
-  <div class="mySlidesNew fade">
-    <img src="https://github.com/user-attachments/assets/dec8a6a7-473e-4a6d-9068-c5a377c0003c" style="height:400px" alt="Shovel">
-    <div class="caption">Shovel</div>
-  </div>
-
-  <!-- Slide 3 -->
-  <div class="mySlidesNew fade">
-    <img src="https://github.com/user-attachments/assets/a0a9c627-1901-4186-9fd0-26164671de5d" style="height:400px" alt="Eve">
-    <div class="caption">Eve (from Wall-E)</div>
-  </div>
-
-  <!-- Slide 4 -->
-  <div class="mySlidesNew fade">
-    <img src="https://github.com/user-attachments/assets/285b947c-3725-4279-a355-4bf2d3228ced" style="height:400px" alt="Detergent">
-    <div class="caption">Detergent Bottle</div>
-  </div>
-
-  <!-- Slide 5 -->
-  <div class="mySlidesNew fade">
-    <img src="https://github.com/user-attachments/assets/caa4f78a-3b40-4ce2-8b63-b26a20a55ebc" style="height:400px" alt="Mouse">
-    <div class="caption">Computer Mouse</div>
-  </div>
-  
-  <!-- Slide 6 -->
-  <div class="mySlidesNew fade">
-    <img src="https://github.com/user-attachments/assets/b48506ad-ad18-4bd0-8d77-d671790b0b4d" style="height:400px" alt="Deo">
-    <div class="caption">Deodorant Roller</div>
-  </div>
-
-  <!-- Slide 7 -->
-  <div class="mySlidesNew fade">
-    <img src="https://github.com/user-attachments/assets/9ee264b1-995a-4929-9e80-af5cff659132" style="height:400px" alt="Body Wash">
-    <div class="caption">Body Wash Bottle</div>
-  </div>
-
-  <!-- Next/Prev Buttons -->
-  <a class="prev" onclick="plusSlidesNew(-1)">❮</a>
-  <a class="next" onclick="plusSlidesNew(1)">❯</a>
-</div>
-
-<div style="margin-bottom: 30px;"></div>
-
-## Simulating a Mobile Manipulator
-I developed software to drive a youBot mobile manipulator (a mobile base with four mecanum wheels and a 5R robot arm) to pick up a block at a specified position, carry it to a desired position, and put it down. The software plans a trajectory for the end-effector of the youBot, performs odometry as the chassis moves, and performs feedforward and feedback control to drive the youBot. The software outputs the configurations of the chassis and arm, the four wheels, and the state of the gripper (open or closed) as a function of time that can be "played" on CoppeliaSim. 
-
-<img width="500" alt="youBot at Home Configuration" src="https://github.com/user-attachments/assets/8b8a57f8-c912-4d9a-be6a-efb5dd0d9caa" />
-youBot at Home Configuration (Image Credit: "Modern Robotics: Mechanics, Planning, and Control")
-
-Each configuration was calculated using the kinematics of the youBot (shown in the image above), a reference trajectory that is calculated based on the initial and final locations of the block, and the calculated feedforward-plus-PI control law. I included a short clip of an example simulation below, where the block is moved from <code>(x, y, &theta;) = (1 m, 0 m, 0 rad)</code> to <code>(x, y, &theta;) = (0 m, -1 m, -&pi;/2 rad)</code>.
-
-<video width="500" controls>
-  <source src="https://github.com/user-attachments/assets/1136f6a4-6b28-4cad-9c45-b1f390a201f0" type="video/mp4">
-</video>
-
-<div style="margin-bottom: 30px;"></div>
-
 ## Machining a 2-DOF Pantograph
 As part of my research at Northwestern, I built a pantograph to track users' finger positions. I included a brief slideshow of some of the steps involved to get from the initial design to the final product. Enjoy!
 
@@ -244,6 +166,84 @@ function plusSlidesNew(n) {
 showSlides();
 showSlidesNew();
 </script>
+
+## Teleoperated Turtle
+Using the `turtlesim` package on ROS, I developed code to command a turtle to traverse waypoints that are generated via service calls. Once the turtle finishes traversing a cycle of waypoints, a custom message is published on the `/loop_metrics` topic that contains the number of loops completed by the turtle, the actual distance traveled, and the error between the actual distance traveled and the straight-line distance of the path.
+
+A video of the turtle following the waypoints can be seen below.
+
+<video width="500" controls>
+  <source src="https://github.com/user-attachments/assets/2dac45da-11d4-454e-9fd4-bd8c3972bc1d" type="video/webm">
+</video>
+
+<div style="margin-bottom: 30px;"></div>
+
+## Solid Modeling
+Below is a slidehow to showcase the surface modeling projects I have worked on, focusing on components and assemblies with smooth, curved surfaces. 
+
+<div class="slideshow-container-new">
+  <!-- Slide 1 -->
+  <div class="mySlidesNew fade">
+    <img src="https://github.com/user-attachments/assets/f6bf8bd6-6267-4b4e-8880-cfb2abbe8962" style="height:400px" alt="Moshi Phone">
+    <div class="caption">Moshi Phone</div>
+  </div>
+
+  <!-- Slide 2 -->
+  <div class="mySlidesNew fade">
+    <img src="https://github.com/user-attachments/assets/dec8a6a7-473e-4a6d-9068-c5a377c0003c" style="height:400px" alt="Shovel">
+    <div class="caption">Shovel</div>
+  </div>
+
+  <!-- Slide 3 -->
+  <div class="mySlidesNew fade">
+    <img src="https://github.com/user-attachments/assets/a0a9c627-1901-4186-9fd0-26164671de5d" style="height:400px" alt="Eve">
+    <div class="caption">Eve (from Wall-E)</div>
+  </div>
+
+  <!-- Slide 4 -->
+  <div class="mySlidesNew fade">
+    <img src="https://github.com/user-attachments/assets/285b947c-3725-4279-a355-4bf2d3228ced" style="height:400px" alt="Detergent">
+    <div class="caption">Detergent Bottle</div>
+  </div>
+
+  <!-- Slide 5 -->
+  <div class="mySlidesNew fade">
+    <img src="https://github.com/user-attachments/assets/caa4f78a-3b40-4ce2-8b63-b26a20a55ebc" style="height:400px" alt="Mouse">
+    <div class="caption">Computer Mouse</div>
+  </div>
+  
+  <!-- Slide 6 -->
+  <div class="mySlidesNew fade">
+    <img src="https://github.com/user-attachments/assets/b48506ad-ad18-4bd0-8d77-d671790b0b4d" style="height:400px" alt="Deo">
+    <div class="caption">Deodorant Roller</div>
+  </div>
+
+  <!-- Slide 7 -->
+  <div class="mySlidesNew fade">
+    <img src="https://github.com/user-attachments/assets/9ee264b1-995a-4929-9e80-af5cff659132" style="height:400px" alt="Body Wash">
+    <div class="caption">Body Wash Bottle</div>
+  </div>
+
+  <!-- Next/Prev Buttons -->
+  <a class="prev" onclick="plusSlidesNew(-1)">❮</a>
+  <a class="next" onclick="plusSlidesNew(1)">❯</a>
+</div>
+
+<div style="margin-bottom: 30px;"></div>
+
+## Simulating a Mobile Manipulator
+I developed software to drive a youBot mobile manipulator (a mobile base with four mecanum wheels and a 5R robot arm) to pick up a block at a specified position, carry it to a desired position, and put it down. The software plans a trajectory for the end-effector of the youBot, performs odometry as the chassis moves, and performs feedforward and feedback control to drive the youBot. The software outputs the configurations of the chassis and arm, the four wheels, and the state of the gripper (open or closed) as a function of time that can be "played" on CoppeliaSim. 
+
+<img width="500" alt="youBot at Home Configuration" src="https://github.com/user-attachments/assets/8b8a57f8-c912-4d9a-be6a-efb5dd0d9caa" />
+youBot at Home Configuration (Image Credit: "Modern Robotics: Mechanics, Planning, and Control")
+
+Each configuration was calculated using the kinematics of the youBot (shown in the image above), a reference trajectory that is calculated based on the initial and final locations of the block, and the calculated feedforward-plus-PI control law. I included a short clip of an example simulation below, where the block is moved from <code>(x, y, &theta;) = (1 m, 0 m, 0 rad)</code> to <code>(x, y, &theta;) = (0 m, -1 m, -&pi;/2 rad)</code>.
+
+<video width="500" controls>
+  <source src="https://github.com/user-attachments/assets/1136f6a4-6b28-4cad-9c45-b1f390a201f0" type="video/mp4">
+</video>
+
+<div style="margin-bottom: 30px;"></div>
 
 
 
