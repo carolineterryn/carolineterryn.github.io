@@ -11,7 +11,7 @@ As part of my Master's thesis at Imperial College London, I designed and develop
 
   <div style="min-width: 0;">
     <img
-    src="https://github.com/user-attachments/assets/0899641f-f73b-4f32-a6e9-3ef180a0d7d1"
+    src="https://github.com/user-attachments/assets/ac8ad006-85c3-47d9-9cb4-e6d6194d7a83"
     alt="Interface CAD"
     style="width: 100%; max-width: 100%; height: auto; object-fit: contain; display: block;"
     />
