@@ -167,17 +167,6 @@ showSlides();
 showSlidesNew();
 </script>
 
-## Teleoperated Turtle
-Using the `turtlesim` package on ROS, I developed code to command a turtle to traverse waypoints that are generated via service calls. Once the turtle finishes traversing a cycle of waypoints, a custom message is published on the `/loop_metrics` topic that contains the number of loops completed by the turtle, the actual distance traveled, and the error between the actual distance traveled and the straight-line distance of the path.
-
-A video of the turtle following the waypoints can be seen below.
-
-<video width="500" controls>
-  <source src="https://github.com/user-attachments/assets/2dac45da-11d4-454e-9fd4-bd8c3972bc1d" type="video/webm">
-</video>
-
-<div style="margin-bottom: 30px;"></div>
-
 ## Solid Modeling
 Below is a slidehow to showcase the surface modeling projects I have worked on, focusing on components and assemblies with smooth, curved surfaces. 
 
@@ -228,6 +217,17 @@ Below is a slidehow to showcase the surface modeling projects I have worked on, 
   <a class="prev" onclick="plusSlidesNew(-1)">❮</a>
   <a class="next" onclick="plusSlidesNew(1)">❯</a>
 </div>
+
+<div style="margin-bottom: 30px;"></div>
+
+## Teleoperated Turtle
+Using the `turtlesim` package on ROS, I developed code to command a turtle to traverse waypoints that are generated via service calls. Once the turtle finishes traversing a cycle of waypoints, a custom message is published on the `/loop_metrics` topic that contains the number of loops completed by the turtle, the actual distance traveled, and the error between the actual distance traveled and the straight-line distance of the path.
+
+A video of the turtle following the waypoints can be seen below.
+
+<video width="500" controls>
+  <source src="https://github.com/user-attachments/assets/2dac45da-11d4-454e-9fd4-bd8c3972bc1d" type="video/webm">
+</video>
 
 <div style="margin-bottom: 30px;"></div>
 
