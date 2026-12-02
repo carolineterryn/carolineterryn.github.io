@@ -1,0 +1,28 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+header {
+  position: static;
+  float: left;
+}
+
+footer {
+  position: static;
+  float: left;
+  clear: left;
+  margin-top: 20px;
+}
+
+header p {
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+@media screen and (max-width: 960px) {
+  header, footer {
+    float: none;
+    width: auto;
+  }
+}
